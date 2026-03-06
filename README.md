@@ -1,16 +1,83 @@
-## Hi there 👋
+# 👋 Hi, I'm Gilvando Matos
 
-<!--
-**Gilvando21/Gilvando21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior QA Test Analyst focused on building scalable automation frameworks for Web, Mobile and API testing.
 
-Here are some ideas to get you started:
+I work with modern automation tools and quality engineering practices to ensure reliable and efficient software delivery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 QA Automation Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
+![NodeJS](https://img.shields.io/badge/Node.js-green)
+![WebdriverIO](https://img.shields.io/badge/WebdriverIO-orange)
+![Playwright](https://img.shields.io/badge/Playwright-blue)
+![Cypress](https://img.shields.io/badge/Cypress-black)
+![Appium](https://img.shields.io/badge/Appium-purple)
+![Supertest](https://img.shields.io/badge/Supertest-lightgrey)
+![Docker](https://img.shields.io/badge/Docker-blue)
+![CI/CD](https://img.shields.io/badge/CI/CD-green)
+
+---
+
+## 🧪 Automation Expertise
+
+**Frontend Automation**
+- Playwright
+- Cypress
+- WebdriverIO
+- Selenium
+
+**Mobile Automation**
+- Appium
+- WebdriverIO
+
+**API Automation**
+- Supertest
+- REST API testing
+- Postman / Newman
+
+**CI/CD**
+- GitHub Actions
+- GitLab CI
+- Jenkins
+
+**Tools**
+- Docker
+- Git
+- Allure Reports
+
+**Methodologies**
+- BDD
+- TDD
+- Shift Left Testing
+- Continuous Testing
+- Agile / Scrum
+
+---
+
+## 🧩 Featured Automation Project
+
+### QA Automation Framework – Mobile & API
+
+Automation framework developed using modern JavaScript automation tools.
+
+✔ Mobile automation with Appium + WebdriverIO  
+✔ API automation using Supertest  
+✔ CRUD validation for REST APIs  
+✔ Page Object Model architecture  
+✔ Ready for CI/CD pipeline execution  
+
+🔗 Repository
+
+https://github.com/Gilvando21/CarrefourTesteTecnico
+
+---
+
+## 📫 Connect with me
+
+LinkedIn  
+https://www.linkedin.com/in/gilvando-matos-3a259821/
+
+GitHub  
+https://github.com/Gilvando21
