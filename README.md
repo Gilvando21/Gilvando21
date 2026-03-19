@@ -68,10 +68,6 @@ Automation framework developed using modern JavaScript automation tools.
 ✔ Page Object Model architecture  
 ✔ Ready for CI/CD pipeline execution  
 
-🔗 Repository
-
-https://github.com/Gilvando21/CarrefourTesteTecnico
-
 ---
 
 ## 📫 Connect with me
